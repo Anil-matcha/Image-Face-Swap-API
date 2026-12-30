@@ -6,6 +6,7 @@ Swap a face in a target image using a source face image. The API guide documents
 
 ## Related Projects
 
+- [Image Face Swap API on Hugging Face](https://huggingface.co/Muapi/Image-Face-Swap-API)
 - [Video-Face-Swap-API](https://github.com/Anil-matcha/Video-Face-Swap-API)
 - [AI-Character-Consistency-API](https://github.com/Anil-matcha/AI-Character-Consistency-API)
 
